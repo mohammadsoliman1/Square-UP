@@ -1,0 +1,243 @@
+.project-card {
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s ease;
+    border: 1px solid rgb(80, 79, 79);
+    overflow: hidden;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(164, 236, 9, 0.986);
+    border-color: var(--primary-color);
+}
+
+.subtitle-above-image {
+    width: 100%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 0 50px;
+ color: var(--writing-color);
+}
+
+.subtitle-above-image h4 {
+    margin: 0;
+    padding: 30px 0;
+    font-size: 26px;
+    font-weight: 600;
+    color: var(--writing-color);
+}
+
+.project-content-wrapper {
+    padding: 0 50px 50px;
+}
+
+.project-image {
+    width: 100%;
+    max-width: 689px;
+    height: auto;
+    border-radius: 12px;
+    margin: 30px 0;
+}
+
+.project-content h3 {
+    margin: 0 0 1rem 0;
+    font-weight: 500;
+    font-size: 24px;
+    color: var(--writing-color-titles);
+}
+
+.link-container {
+    margin-bottom: 30px;
+}
+
+.link-with-arrow {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.title-link-wrapper {
+    flex: 1;
+}
+
+.project-link {
+    text-decoration: none;
+    font-size: 20px;
+    color: var(--writing-color-titles);
+    background: var(--rarely-backgroundcolor);
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    display: inline-block;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.arrow-link {
+    width: 54px;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--rarely-backgroundcolor);
+    border-radius: 8px;
+    padding: 12px;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+    margin-top: 10px;
+    list-style-type: none !important;
+
+}
+
+.arrow-icon {
+    width: 17px;
+    height: 17px;
+    transition: transform 0.2s ease;
+}
+
+
+.link-with-arrow:hover .arrow-icon {
+    transform: translate(2px, -2px);
+}
+
+.project-description {
+    width: 100%;
+   
+    max-width: 698px;
+    color: var(--writing-color);
+    line-height: 150%;
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+.achievements ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.achievements li {
+    color: var(--writing-color);
+    line-height: 150%;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+
+
+
+/* تحسينات إضافية للتحريكات */
+.project-card {
+    transform-origin: center;
+}
+
+.project-image {
+    transform-origin: center;
+}
+
+.arrow-icon {
+    transition: transform 0.3s ease;
+}
+
+.project-link {
+    transition: all 0.3s ease;
+}
+
+.achievements li {
+    transition: all 0.3s ease;
+    position: relative;
+    padding-left: 10px;
+}
+
+.achievements li::before {
+    content: "•";
+    color: var(--primary-color);
+    position: absolute;
+    left: -15px;
+    transition: all 0.3s ease;
+}
+
+.achievements li:hover::before {
+    transform: scale(1.5);
+}
+
+
+
+
+
+@media screen and (max-width: 1440px) {
+    .subtitle-above-image {
+        padding: 0 40px;
+    }
+
+    .subtitle-above-image h4 {
+        padding: 25px 0;
+        font-size: 24px;
+    }
+
+    .project-content-wrapper {
+        padding: 0 40px 40px;
+    }
+
+    .project-content h3 {
+        font-size: 22px;
+    }
+
+    .project-link {
+        font-size: 18px;
+    }
+
+    .project-description,
+    .achievements li {
+        font-size: 17px;
+    }
+
+    .project-image {
+        max-width: 100%;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .subtitle-above-image {
+        padding: 0 25px;
+    }
+
+    .subtitle-above-image h4 {
+        padding: 20px 0;
+        font-size: 22px;
+    }
+
+    .project-content-wrapper {
+        padding: 0 25px 25px;
+    }
+
+    .project-content h3 {
+        font-size: 20px;
+    }
+
+    .link-with-arrow {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .arrow-link {
+        align-self: flex-start;
+        margin-top: 15px;
+    }
+
+    .project-link {
+        font-size: 17px;
+        padding: 7px 12px;
+    }
+
+    .project-description,
+    .achievements li {
+        font-size: 16px;
+    }
+
+    .project-image {
+        margin: 20px 0;
+    }
+}

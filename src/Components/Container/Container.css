@@ -1,0 +1,13 @@
+.RB_container{
+    display: flex;
+    flex-wrap: wrap;
+
+}
+@media screen and (max-width:1440px) {
+
+}
+@media screen and (max-width:992px) {
+.RB_container{
+    flex-direction: column;
+}
+}

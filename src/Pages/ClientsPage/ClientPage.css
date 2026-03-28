@@ -1,0 +1,66 @@
+.RS_tableShow {
+  width: 100%;
+  border-collapse: collapse;
+
+}
+
+.RS_tableShow thead {
+  position: sticky;
+  top: 0;
+  background-color: var(  --writing-color-titles);
+  
+
+}
+
+.RS_tableShow th, 
+.RS_tableShow td {
+padding: 1rem;
+  border: 1px solid #dddddd24;
+}
+
+   
+.table{
+    display: grid;
+ 
+ 
+}
+.tablo td:nth-child(5) {
+  max-width: 300px;
+  white-space: nowrap;
+  overflow: hidden;
+
+}
+.RS_tableShow thead{
+background-color: rgb(95, 108, 67);
+color: var(--color-accent);
+z-index: 2;
+}
+.RS_tableShow tbody{
+ color: var(--color-text);
+
+}
+
+
+.RS_tableShow{
+
+    padding: 15px;
+ font-size: 16px;
+    height: 300px;
+    overflow-y: scroll;
+    height: 100%;
+    border-radius: 16px;
+    -webkit-border-radius: 16px;
+    -moz-border-radius: 16px;
+    -ms-border-radius: 16px;
+    -o-border-radius: 16px;
+}
+.RS_tableContainer {
+  height: calc(100vh - 100px); 
+
+  width: 100%;
+
+  padding: 10px;
+  box-sizing: border-box;
+}
+.RS_tableEdit{width: 70%;}
+
